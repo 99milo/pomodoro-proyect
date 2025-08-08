@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pomodoro App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Pomodoro + Tareas</h1>
+
+    <div class="timer">
+      <h2 id="timer-label">Trabajo</h2>
+      <div id="time">25:00</div>
+      <button onclick="startTimer()">Iniciar</button>
+      <button onclick="resetTimer()">Resetear</button>
+    </div>
+
+    <div class="settings">
+      <label>Minutos de trabajo: <input type="number" id="work-minutes" value="25" /></label>
+      <label>Minutos de descanso: <input type="number" id="break-minutes" value="5" /></label>
+    </div>
+
+    <div class="tasks">
+      <h2>Tareas</h2>
+      <input type="text" id="task-input" placeholder="Nueva tarea..." />
+      <button onclick="addTask()">Agregar</button>
+      <ul id="task-list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
